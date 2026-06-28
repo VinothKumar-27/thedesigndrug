@@ -995,18 +995,33 @@ function Footer() {
       <div className="container-luxe">
         <div className="grid lg:grid-cols-[2fr_1fr_1fr_1.4fr] gap-12">
           <div>
-            <div className="flex items-baseline gap-2">
-              <span className="font-display text-3xl">Maison</span>
-              <span className="font-button text-[0.62rem] tracking-[0.32em] uppercase text-primary-foreground/60">
-                Atelier
+            <div className="flex items-center gap-3">
+              <img
+                src={logoAsset.url}
+                alt="The Design Drug"
+                width={44}
+                height={44}
+                className="size-11 object-contain"
+              />
+              <span className="font-button text-[0.75rem] tracking-[0.32em] uppercase text-primary-foreground">
+                The Design Drug
               </span>
             </div>
             <p className="mt-6 text-primary-foreground/70 leading-relaxed max-w-sm">
-              An interior design studio crafting quietly considered, deeply
-              intentional spaces across Europe and beyond.
+              Award-winning interior design studio based in Bhubaneswar, Odisha —
+              crafting bespoke residential and commercial interiors PAN India.
+              Led by Samprit Saurav Panigrahi.
             </p>
             <div className="mt-8 flex gap-3">
-              <SocialIcon><Instagram className="size-4" /></SocialIcon>
+              <a
+                href="https://www.instagram.com/thedesigndrug/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="size-10 border border-primary-foreground/25 grid place-items-center hover:bg-primary-foreground hover:text-primary transition-colors"
+                aria-label="Instagram"
+              >
+                <Instagram className="size-4" />
+              </a>
               <SocialIcon><Linkedin className="size-4" /></SocialIcon>
             </div>
           </div>
@@ -1036,8 +1051,8 @@ function Footer() {
         </div>
 
         <div className="mt-16 pt-8 border-t border-primary-foreground/15 flex flex-wrap items-center justify-between gap-4 text-xs text-primary-foreground/55 font-button tracking-wider uppercase">
-          <p>© {new Date().getFullYear()} Maison Atelier. All rights reserved.</p>
-          <p>Paris · London · Milan</p>
+          <p>© {new Date().getFullYear()} The Design Drug. All rights reserved.</p>
+          <p>Bhubaneswar · PAN India</p>
         </div>
       </div>
     </footer>
