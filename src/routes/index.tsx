@@ -890,29 +890,29 @@ function Contact() {
             <InfoBlock
               icon={<MapPin className="size-4" />}
               title="Studio"
-              lines={["12 Rue de Sèvres", "75007 Paris, France"]}
+              lines={["VSS Nagar, Bhubaneswar", "Odisha, India 751007"]}
             />
             <InfoBlock
               icon={<Phone className="size-4" />}
               title="Telephone"
-              lines={["+33 1 42 22 18 04"]}
+              lines={["+91 77358 83974"]}
             />
             <InfoBlock
               icon={<Mail className="size-4" />}
               title="Email"
-              lines={["studio@maison-atelier.com"]}
+              lines={["hello@thedesigndrug.com"]}
             />
             <InfoBlock
               icon={<Clock className="size-4" />}
               title="Hours"
-              lines={["Monday – Friday  ·  09:00 – 18:00", "Saturday by appointment"]}
+              lines={["Monday – Saturday  ·  10:00 – 19:00", "Sunday by appointment"]}
             />
           </div>
           <div className="mt-12 aspect-[4/3] overflow-hidden border border-border">
             <iframe
               title="Studio location"
               className="w-full h-full grayscale"
-              src="https://www.openstreetmap.org/export/embed.html?bbox=2.318%2C48.849%2C2.332%2C48.857&layer=mapnik"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=85.815%2C20.290%2C85.855%2C20.315&layer=mapnik&marker=20.3025%2C85.8350"
             />
           </div>
         </div>
