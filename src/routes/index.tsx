@@ -772,7 +772,9 @@ function Instagrams() {
             </h2>
           </div>
           <a
-            href="#"
+            href="https://www.instagram.com/thedesigndrug/"
+            target="_blank"
+            rel="noopener noreferrer"
             className="reveal font-button text-xs tracking-[0.22em] uppercase text-primary flex items-center gap-2 hover:gap-3 transition-all"
           >
             Follow the studio <ArrowUpRight className="size-4" />
@@ -782,7 +784,9 @@ function Instagrams() {
           {imgs.map((src, i) => (
             <a
               key={i}
-              href="#"
+              href="https://www.instagram.com/thedesigndrug/"
+              target="_blank"
+              rel="noopener noreferrer"
               className="reveal group relative overflow-hidden aspect-square"
               style={{ transitionDelay: `${i * 50}ms` }}
             >
