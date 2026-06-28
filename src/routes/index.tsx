@@ -7,7 +7,7 @@ import {
   Minus,
   Plus,
   Instagram,
-  Linkedin,
+  
   Mail,
   MapPin,
   Phone,
@@ -1022,7 +1022,7 @@ function Footer() {
               >
                 <Instagram className="size-4" />
               </a>
-              <SocialIcon><Linkedin className="size-4" /></SocialIcon>
+              
             </div>
           </div>
 
