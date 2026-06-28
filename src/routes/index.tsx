@@ -120,12 +120,16 @@ function Nav() {
       }`}
     >
       <div className="container-luxe flex items-center justify-between py-5">
-        <a href="#top" className="flex items-baseline gap-2">
-          <span className="font-display text-2xl tracking-tight text-primary">
-            Maison
-          </span>
-          <span className="font-button text-[0.65rem] tracking-[0.32em] uppercase text-secondary">
-            Atelier
+        <a href="#top" className="flex items-center gap-3">
+          <img
+            src={logoAsset.url}
+            alt="The Design Drug"
+            width={40}
+            height={40}
+            className="size-9 object-contain"
+          />
+          <span className="font-button text-[0.7rem] tracking-[0.32em] uppercase text-primary">
+            The Design Drug
           </span>
         </a>
         <nav className="hidden lg:flex items-center gap-9">
@@ -191,7 +195,7 @@ function Hero() {
       <div className="relative container-luxe min-h-screen flex flex-col justify-end pb-28 pt-40">
         <div className="max-w-4xl">
           <p className="eyebrow text-white/80 mb-6 reveal">
-            Maison Atelier — Est. 2017
+            The Design Drug · Award-Winning Studio · Since 2020
           </p>
           <h1 className="font-display text-white text-[2.6rem] sm:text-6xl lg:text-[5.5rem] leading-[1.02] tracking-tight reveal">
             Designing spaces<br />
@@ -573,19 +577,19 @@ function WhyUs() {
 function Testimonials() {
   const t = [
     {
-      q: "Maison Atelier reshaped not just our home but the way we live in it. Every detail feels considered, calm, and unmistakably ours.",
-      n: "Anaïs Moreau",
-      r: "Penthouse · Paris 7e",
+      q: "The Design Drug reshaped not just our home but the way we live in it. Every detail feels considered, calm, and unmistakably ours.",
+      n: "Ananya Mohanty",
+      r: "Apartment · Bhubaneswar",
     },
     {
-      q: "A studio of quiet rigour. They balanced our brief, our budget and our families with extraordinary grace.",
-      n: "James & Priya Ellis",
-      r: "Country house · Cotswolds",
+      q: "A studio of quiet rigour. Samprit and his team balanced our brief, our budget and our family with extraordinary grace.",
+      n: "Rohit & Priya Das",
+      r: "Villa · Cuttack",
     },
     {
       q: "The interiors look like a magazine — but more importantly, they feel like home. We couldn't have asked for more.",
-      n: "Léa Rousseau",
-      r: "Apartment · Lyon",
+      n: "Meera Subramanian",
+      r: "Penthouse · Bengaluru",
     },
   ];
   const [i, setI] = useState(0);
@@ -707,7 +711,7 @@ function FAQ() {
     ],
     [
       "Which cities do you serve?",
-      "Our studio is based in Paris and we work across Europe, the Middle East, and select international projects.",
+      "Our studio is based in Bhubaneswar and we work across India — from Odisha and the eastern region to projects PAN India.",
     ],
   ];
   const [open, setOpen] = useState<number | null>(0);
@@ -764,7 +768,7 @@ function Instagrams() {
           <div className="reveal">
             <p className="eyebrow">Instagram</p>
             <h2 className="mt-4 font-display text-3xl md:text-5xl text-primary">
-              @maison.atelier
+              @thedesigndrug
             </h2>
           </div>
           <a
