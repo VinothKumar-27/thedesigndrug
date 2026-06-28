@@ -23,21 +23,23 @@ import p4 from "@/assets/project-4.jpg";
 import p5 from "@/assets/project-5.jpg";
 import p6 from "@/assets/project-6.jpg";
 import consult from "@/assets/consult.jpg";
+import logoAsset from "@/assets/design-drug-logo.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Maison Atelier — Luxury Interior Design Studio" },
+      { title: "The Design Drug — Award-Winning Interior Studio, Bhubaneswar" },
       {
         name: "description",
         content:
-          "Bespoke residential and commercial interior design — timeless aesthetics, premium materials, flawless execution.",
+          "Award-winning interior design studio based in Bhubaneswar. Bespoke residential and commercial interiors across India, led by Samprit Saurav Panigrahi.",
       },
-      { property: "og:title", content: "Maison Atelier — Luxury Interior Design" },
+      { property: "og:title", content: "The Design Drug — Interior Studio" },
       {
         property: "og:description",
-        content: "Designing spaces that inspire everyday living.",
+        content: "Designing spaces that inspire everyday living. Since 2020.",
       },
+      { property: "og:image", content: logoAsset.url },
     ],
   }),
   component: Home,
