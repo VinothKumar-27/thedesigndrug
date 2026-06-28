@@ -23,21 +23,23 @@ import p4 from "@/assets/project-4.jpg";
 import p5 from "@/assets/project-5.jpg";
 import p6 from "@/assets/project-6.jpg";
 import consult from "@/assets/consult.jpg";
+import logoAsset from "@/assets/design-drug-logo.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Maison Atelier — Luxury Interior Design Studio" },
+      { title: "The Design Drug — Award-Winning Interior Studio, Bhubaneswar" },
       {
         name: "description",
         content:
-          "Bespoke residential and commercial interior design — timeless aesthetics, premium materials, flawless execution.",
+          "Award-winning interior design studio based in Bhubaneswar. Bespoke residential and commercial interiors across India, led by Samprit Saurav Panigrahi.",
       },
-      { property: "og:title", content: "Maison Atelier — Luxury Interior Design" },
+      { property: "og:title", content: "The Design Drug — Interior Studio" },
       {
         property: "og:description",
-        content: "Designing spaces that inspire everyday living.",
+        content: "Designing spaces that inspire everyday living. Since 2020.",
       },
+      { property: "og:image", content: logoAsset.url },
     ],
   }),
   component: Home,
@@ -118,12 +120,16 @@ function Nav() {
       }`}
     >
       <div className="container-luxe flex items-center justify-between py-5">
-        <a href="#top" className="flex items-baseline gap-2">
-          <span className="font-display text-2xl tracking-tight text-primary">
-            Maison
-          </span>
-          <span className="font-button text-[0.65rem] tracking-[0.32em] uppercase text-secondary">
-            Atelier
+        <a href="#top" className="flex items-center gap-3">
+          <img
+            src={logoAsset.url}
+            alt="The Design Drug"
+            width={40}
+            height={40}
+            className="size-9 object-contain"
+          />
+          <span className="font-button text-[0.7rem] tracking-[0.32em] uppercase text-primary">
+            The Design Drug
           </span>
         </a>
         <nav className="hidden lg:flex items-center gap-9">
@@ -189,7 +195,7 @@ function Hero() {
       <div className="relative container-luxe min-h-screen flex flex-col justify-end pb-28 pt-40">
         <div className="max-w-4xl">
           <p className="eyebrow text-white/80 mb-6 reveal">
-            Maison Atelier — Est. 2017
+            The Design Drug · Award-Winning Studio · Since 2020
           </p>
           <h1 className="font-display text-white text-[2.6rem] sm:text-6xl lg:text-[5.5rem] leading-[1.02] tracking-tight reveal">
             Designing spaces<br />
@@ -423,7 +429,7 @@ function Projects() {
   const projects = [
     { img: p1, name: "Linen House", cat: "Bedroom · Residence", span: "tall" },
     { img: p2, name: "Indigo Kitchen", cat: "Kitchen · Apartment", span: "wide" },
-    { img: p3, name: "Atelier Table", cat: "Dining · Townhouse", span: "tall" },
+    { img: p3, name: "Heritage Table", cat: "Dining · Townhouse", span: "tall" },
     { img: p4, name: "Cap d'Antibes", cat: "Villa · Coastal", span: "wide" },
     { img: p5, name: "Travertine Bath", cat: "Bathroom · Penthouse", span: "tall" },
     { img: p6, name: "Walnut Study", cat: "Office · Residence", span: "wide" },
@@ -571,19 +577,19 @@ function WhyUs() {
 function Testimonials() {
   const t = [
     {
-      q: "Maison Atelier reshaped not just our home but the way we live in it. Every detail feels considered, calm, and unmistakably ours.",
-      n: "Anaïs Moreau",
-      r: "Penthouse · Paris 7e",
+      q: "The Design Drug reshaped not just our home but the way we live in it. Every detail feels considered, calm, and unmistakably ours.",
+      n: "Ananya Mohanty",
+      r: "Apartment · Bhubaneswar",
     },
     {
-      q: "A studio of quiet rigour. They balanced our brief, our budget and our families with extraordinary grace.",
-      n: "James & Priya Ellis",
-      r: "Country house · Cotswolds",
+      q: "A studio of quiet rigour. Samprit and his team balanced our brief, our budget and our family with extraordinary grace.",
+      n: "Rohit & Priya Das",
+      r: "Villa · Cuttack",
     },
     {
       q: "The interiors look like a magazine — but more importantly, they feel like home. We couldn't have asked for more.",
-      n: "Léa Rousseau",
-      r: "Apartment · Lyon",
+      n: "Meera Subramanian",
+      r: "Penthouse · Bengaluru",
     },
   ];
   const [i, setI] = useState(0);
@@ -705,7 +711,7 @@ function FAQ() {
     ],
     [
       "Which cities do you serve?",
-      "Our studio is based in Paris and we work across Europe, the Middle East, and select international projects.",
+      "Our studio is based in Bhubaneswar and we work across India — from Odisha and the eastern region to projects PAN India.",
     ],
   ];
   const [open, setOpen] = useState<number | null>(0);
@@ -762,11 +768,13 @@ function Instagrams() {
           <div className="reveal">
             <p className="eyebrow">Instagram</p>
             <h2 className="mt-4 font-display text-3xl md:text-5xl text-primary">
-              @maison.atelier
+              @thedesigndrug
             </h2>
           </div>
           <a
-            href="#"
+            href="https://www.instagram.com/thedesigndrug/"
+            target="_blank"
+            rel="noopener noreferrer"
             className="reveal font-button text-xs tracking-[0.22em] uppercase text-primary flex items-center gap-2 hover:gap-3 transition-all"
           >
             Follow the studio <ArrowUpRight className="size-4" />
@@ -776,7 +784,9 @@ function Instagrams() {
           {imgs.map((src, i) => (
             <a
               key={i}
-              href="#"
+              href="https://www.instagram.com/thedesigndrug/"
+              target="_blank"
+              rel="noopener noreferrer"
               className="reveal group relative overflow-hidden aspect-square"
               style={{ transitionDelay: `${i * 50}ms` }}
             >
@@ -880,29 +890,29 @@ function Contact() {
             <InfoBlock
               icon={<MapPin className="size-4" />}
               title="Studio"
-              lines={["12 Rue de Sèvres", "75007 Paris, France"]}
+              lines={["VSS Nagar, Bhubaneswar", "Odisha, India 751007"]}
             />
             <InfoBlock
               icon={<Phone className="size-4" />}
               title="Telephone"
-              lines={["+33 1 42 22 18 04"]}
+              lines={["+91 77358 83974"]}
             />
             <InfoBlock
               icon={<Mail className="size-4" />}
               title="Email"
-              lines={["studio@maison-atelier.com"]}
+              lines={["hello@thedesigndrug.com"]}
             />
             <InfoBlock
               icon={<Clock className="size-4" />}
               title="Hours"
-              lines={["Monday – Friday  ·  09:00 – 18:00", "Saturday by appointment"]}
+              lines={["Monday – Saturday  ·  10:00 – 19:00", "Sunday by appointment"]}
             />
           </div>
           <div className="mt-12 aspect-[4/3] overflow-hidden border border-border">
             <iframe
               title="Studio location"
               className="w-full h-full grayscale"
-              src="https://www.openstreetmap.org/export/embed.html?bbox=2.318%2C48.849%2C2.332%2C48.857&layer=mapnik"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=85.815%2C20.290%2C85.855%2C20.315&layer=mapnik&marker=20.3025%2C85.8350"
             />
           </div>
         </div>
@@ -985,18 +995,33 @@ function Footer() {
       <div className="container-luxe">
         <div className="grid lg:grid-cols-[2fr_1fr_1fr_1.4fr] gap-12">
           <div>
-            <div className="flex items-baseline gap-2">
-              <span className="font-display text-3xl">Maison</span>
-              <span className="font-button text-[0.62rem] tracking-[0.32em] uppercase text-primary-foreground/60">
-                Atelier
+            <div className="flex items-center gap-3">
+              <img
+                src={logoAsset.url}
+                alt="The Design Drug"
+                width={44}
+                height={44}
+                className="size-11 object-contain"
+              />
+              <span className="font-button text-[0.75rem] tracking-[0.32em] uppercase text-primary-foreground">
+                The Design Drug
               </span>
             </div>
             <p className="mt-6 text-primary-foreground/70 leading-relaxed max-w-sm">
-              An interior design studio crafting quietly considered, deeply
-              intentional spaces across Europe and beyond.
+              Award-winning interior design studio based in Bhubaneswar, Odisha —
+              crafting bespoke residential and commercial interiors PAN India.
+              Led by Samprit Saurav Panigrahi.
             </p>
             <div className="mt-8 flex gap-3">
-              <SocialIcon><Instagram className="size-4" /></SocialIcon>
+              <a
+                href="https://www.instagram.com/thedesigndrug/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="size-10 border border-primary-foreground/25 grid place-items-center hover:bg-primary-foreground hover:text-primary transition-colors"
+                aria-label="Instagram"
+              >
+                <Instagram className="size-4" />
+              </a>
               <SocialIcon><Linkedin className="size-4" /></SocialIcon>
             </div>
           </div>
@@ -1026,8 +1051,8 @@ function Footer() {
         </div>
 
         <div className="mt-16 pt-8 border-t border-primary-foreground/15 flex flex-wrap items-center justify-between gap-4 text-xs text-primary-foreground/55 font-button tracking-wider uppercase">
-          <p>© {new Date().getFullYear()} Maison Atelier. All rights reserved.</p>
-          <p>Paris · London · Milan</p>
+          <p>© {new Date().getFullYear()} The Design Drug. All rights reserved.</p>
+          <p>Bhubaneswar · PAN India</p>
         </div>
       </div>
     </footer>

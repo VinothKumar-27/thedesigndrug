@@ -77,16 +77,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Maison Atelier — Luxury Interior Design Studio" },
-      { name: "description", content: "Bespoke residential and commercial interior design crafted with timeless elegance, premium materials, and flawless execution." },
-      { name: "author", content: "Maison Atelier" },
-      { property: "og:title", content: "Maison Atelier — Luxury Interior Design Studio" },
-      { property: "og:description", content: "Designing spaces that inspire everyday living." },
+      { title: "The Design Drug — Award-Winning Interior Studio, Bhubaneswar" },
+      { name: "description", content: "Award-winning bespoke interior design studio in Bhubaneswar, Odisha — residential and commercial interiors PAN India." },
+      { name: "author", content: "The Design Drug" },
+      { property: "og:title", content: "The Design Drug — Interior Studio" },
+      { property: "og:description", content: "Designing spaces that inspire everyday living. Since 2020." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
+      { rel: "icon", type: "image/png", href: "/__l5e/assets-v1/7616a00c-1f73-4891-95ed-c18bb0a3867f/design-drug-logo.png" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
