@@ -429,7 +429,7 @@ function Projects() {
   const projects = [
     { img: p1, name: "Linen House", cat: "Bedroom · Residence", span: "tall" },
     { img: p2, name: "Indigo Kitchen", cat: "Kitchen · Apartment", span: "wide" },
-    { img: p3, name: "Atelier Table", cat: "Dining · Townhouse", span: "tall" },
+    { img: p3, name: "Heritage Table", cat: "Dining · Townhouse", span: "tall" },
     { img: p4, name: "Cap d'Antibes", cat: "Villa · Coastal", span: "wide" },
     { img: p5, name: "Travertine Bath", cat: "Bathroom · Penthouse", span: "tall" },
     { img: p6, name: "Walnut Study", cat: "Office · Residence", span: "wide" },
